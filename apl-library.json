@@ -1,0 +1,20 @@
+{
+  "name": "metaphone",
+  "package": "Metaphone",
+  "version": "1.0.0",
+  "title": "مكتبة metaphone — مكتبة metaphone للغة APL للغة APL",
+  "description": "مكتبة metaphone للغة APL. كلمات عربية للغة APL تلف حزمة metaphone.",
+  "entry": "metaphone_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Metaphone"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "metaphone"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-metaphone"
+}
